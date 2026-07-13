@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S. Suba Hariharan - Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f6f9;
+            color: #333;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #007bff, #0056b3);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+        }
+
+        section {
+            background: #ffffff;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        section h2 {
+            color: #0056b3;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #e9ecef;
+            padding-bottom: 5px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-top: 10px;
+            margin-bottom: 15px;
+            border: 3px solid #007bff;
+            display: block;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 10px;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+        }
+
+        .project-item {
+            background: #f8f9fa;
+            padding: 15px;
+            margin-top: 15px;
+            border-left: 5px solid #007bff;
+            border-radius: 4px;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background-color: #28a745;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .download-btn:hover {
+            background-color: #218838;
+        }
+
+        footer {
+            background-color: #212529;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        footer h2 {
+            margin-bottom: 10px;
+        }
+
+        .footer-text {
+            font-size: 0.85rem;
+            color: #adb5bd;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>S. Suba Hariharan</h1>
+        <p>Electronics & Communication Engineering Student | Web Developer</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <!-- Rename your laptop's image file to profil.jpg and place it in the same folder as this HTML file -->
+        <img src="profil.jpg" alt="Suba Hariharan" class="profile-img">
+        <p>Hi, I am an enthusiastic Electronics and Communication Engineering student from CK College of Engineering and Technology. I am passionate about Software, Web Development, and Embedded Systems (IoT). I love exploring new technologies and building impact-driven projects.</p>
+    </section>
+
+    <section>
+        <h2>Technical Skills</h2>
+        <ul>
+            <li><strong>Languages:</strong> Python, C, JavaScript (Basics)</li>
+            <li><strong>Web Technologies:</strong> HTML5, CSS3, Web Development</li>
+            <li><strong>Core Engineering:</strong> PCB Design, IoT Basics, Digital Electronics</li>
+            <li><strong>Tools:</strong> VS Code, IDLE</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        <div class="project-item">
+            <h3>Student Management System (Python)</h3>
+            <p>A console application developed using Python to manage, track, and handle student records efficiently.</p>
+        </div>
+        <div class="project-item">
+            <h3>Personal Portfolio Website</h3>
+            <p>A clean and professional responsive portfolio website built using HTML and CSS to display my profile, skills, and resume.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Resume</h2>
+        <p>Click the button below to view or download my detailed professional resume:</p>
+        <!-- Place your resume PDF in the same folder with this exact filename -->
+        <a href="resume.pdf" class="download-btn" download>Download Resume (PDF)</a>
+    </section>
+
+    <footer>
+        <h2>Contact Me</h2>
+        <p>Email: subahariharan1524@gmail.com | Phone: +91 63690 50656</p>
+        <p>Location: Cuddalore, Tamil Nadu, India</p>
+        <p class="footer-text">&copy; 2026 S. Suba Hariharan. All Rights Reserved | Internship Task 1</p>
+    </footer>
+
+</body>
+</html>

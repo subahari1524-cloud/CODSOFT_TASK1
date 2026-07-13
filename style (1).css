@@ -1,0 +1,118 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f9;
+    color: #333;
+    padding: 20px;
+}
+
+/* Header Section */
+header {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+/* Section Containers */
+section {
+    background: #ffffff;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    color: #0056b3;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 5px;
+}
+
+/* Profile Image Design */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid #007bff;
+    display: block;
+}
+
+/* Skills & Lists */
+ul {
+    list-style-position: inside;
+    margin-left: 10px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* Project Styling */
+.project-item {
+    background: #f8f9fa;
+    padding: 15px;
+    margin-top: 15px;
+    border-left: 5px solid #007bff;
+    border-radius: 4px;
+}
+
+.project-item h3 {
+    margin-bottom: 5px;
+}
+
+/* Button Styling */
+.download-btn {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.download-btn:hover {
+    background-color: #218838;
+}
+
+/* Footer Section */
+footer {
+    background-color: #212529;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+.footer-text {
+    font-size: 0.85rem;
+    color: #adb5bd;
+    margin-top: 15px;
+}
